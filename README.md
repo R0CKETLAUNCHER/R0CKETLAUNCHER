@@ -10,7 +10,7 @@ ${\textsf{\color{#405B8D} it }}$ ${\textsf{\color{#D1D5C7} he }}$ ${\textsf{\col
 <details>
     <summary> ${\textsf{\color{#C4549E} ❤︎ }}$ </summary>
  <a href="https://github.com/taxduo4ever">vegas</a>
- <a href="https://github.com/cupiidshot">Zaph</a> <a href="https://github.com/putmetorestimnotyourstosave">Jay</a> <a href="https://github.com/dr-vanta">Vanta</a> <a href="https://github.com/star-employee">Zixuan</a> 
+ <a href="https://github.com/TRIP-MINE">Zaph</a> <a href="https://github.com/putmetorestimnotyourstosave">Jay</a> <a href="https://github.com/dr-vanta">Vanta</a> <a href="https://github.com/star-employee">Zixuan</a> 
  
 
 </details>
