@@ -17,4 +17,4 @@ ${\textsf{\color{#405B8D} it }}$ ${\textsf{\color{#D1D5C7} he }}$ ${\textsf{\col
 
 > <sup> <I> links are a wip! </I> </sup>
 
-#### <sup> [atabook](https://static.wikitide.net/phightingwiki/4/47/Placeholder.png)
+<b> <I> <sup> [atabook](https://static.wikitide.net/phightingwiki/4/47/Placeholder.png) <I> <b>
