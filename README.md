@@ -15,7 +15,7 @@ ${\textsf{\color{#405B8D} it }}$ ${\textsf{\color{#D1D5C7} he }}$ ${\textsf{\col
 
 </details>
 
-<b> <I> [新book](https://pure-vessel.atabook.org/?page=1) </I> </b> 
+<b> <I> [新book](https://pure-vessel.atabook.org/?page=1) [strawpage](https://cogheart.straw.page/) </I> </b> 
 
-> <sup> other links are a wip </sup>
+
 
