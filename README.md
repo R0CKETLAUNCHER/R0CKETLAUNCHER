@@ -19,4 +19,4 @@ ${\textsf{\color{#405B8D} it }}$ ${\textsf{\color{#D1D5C7} he }}$ ${\textsf{\col
 
 > <sup> other links are a wip </sup>
 
-my  <b> <I> [tree](https://decomytree.net/t/87rtxt) <I> <b> 
+${\textsf{\color{#D08EA9} my }}$ <b> <I> [tree](https://decomytree.net/t/87rtxt) <I> <b> 
