@@ -1,6 +1,6 @@
 <div align="center">  
     
-<img width="350" height=“350” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_6190.png"> 
+<img width="300" height=“300” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_6190.png"> 
 
 
 <h2> ${\textsf{\color{#DF8094} machine }}$ ${\textsf{\color{#213007} rocket }}$ </h2> 
