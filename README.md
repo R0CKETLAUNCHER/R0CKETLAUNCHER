@@ -5,7 +5,7 @@
 
 <h2> ${\textsf{\color{#DF8094} machine }}$ ${\textsf{\color{#213007} rocket }}$ </h2> 
 
-${\textsf{\color{#82AD91} it }}$ ${\textsf{\color{#E9DBC1} he }}$ ${\textsf{\color{#C4549E} machine }}$
+${\textsf{\color{#82AD91} it }}$ ${\textsf{\color{#E9DBC1} he }}$ ${\textsf{\color{#B25F69} machine }}$
 
 <details>
     <summary> ${\textsf{\color{#c84b7a } ❤︎ }}$ </summary>
