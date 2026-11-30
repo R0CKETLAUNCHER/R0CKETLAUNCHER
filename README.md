@@ -3,7 +3,7 @@
 <img width="500" height=“500” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_6190.png"> 
 
 
-<h2> ${\textsf{\color{#DF8094} machine }}$ ${\textsf{\color{#36487E} rocket }}$ </h2> 
+<h2> ${\textsf{\color{#DF8094} machine }}$ ${\textsf{\color{#213007} rocket }}$ </h2> 
 
 ${\textsf{\color{#405B8D} it }}$ ${\textsf{\color{#D1D5C7} he }}$ ${\textsf{\color{#C4549E} machine }}$
 
