@@ -9,7 +9,7 @@
   
  
   
- ${\textsf{\color{#AA3864} machine }}$ ${\textsf{\color{#E2D7D2}  or  }}$ ${\textsf{\color{#353D55} sebastian  }}$ <br> ${\textsf{\color{#4B4E5D} it  }}$ ${\textsf{\color{#AA3864}  ✿  }}$ ${\textsf{\color{#E2D7D2}  machine  }}$ ${\textsf{\color{#AA3864}  ✿  }}$ ${\textsf{\color{#4B4E5D} any  }}$ <br>
+<h2> ${\textsf{\color{#AA3864} machine }}$ </h2> <br> ${\textsf{\color{#4B4E5D} it  }}$ ${\textsf{\color{#AA3864}  ✿  }}$ ${\textsf{\color{#E2D7D2}  machine  }}$ ${\textsf{\color{#AA3864}  ✿  }}$ ${\textsf{\color{#4B4E5D} any  }}$ <br>
 
 ##
 
