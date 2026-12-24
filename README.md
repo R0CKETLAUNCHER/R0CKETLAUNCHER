@@ -1,4 +1,4 @@
-  $<div align="center"> 
+  <div align="center"> 
  
 <img a width="700"  src="https://file.garden/aZrZgVKh3wfTGmod/IMG_3290.png"> 
 
@@ -15,12 +15,12 @@
 
 
    <br>
-   {\textsf{\color{#E2D7D2} basic }}$ ${\textsf{\color{#AA3864} dni }}$
+   
+  ${\textsf{\color{#E2D7D2} basic }}$ ${\textsf{\color{#AA3864} dni }}$
 
 ${\textsf{\color{#4B4E5D} i block freely }}$ <br>
 ${\textsf{\color{#6A636C}dnc inspo is ok  }}$ <br>
 ${\textsf{\color{#816E73}I I like hollowknight/ss, phighting!, }}$ <br>${\textsf{\color{#A68D87} deltarune and smg4/cav  }}$
-
 <details>
  
  
