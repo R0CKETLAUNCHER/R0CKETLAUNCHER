@@ -29,7 +29,7 @@ ${\textsf{\color{#816E73} I like the hollowknight series, phighting!, }}$ <br>${
   <summary> ${\textsf{\color{#AA3864} ❤︎ }}$ </summary>
   </p>
  <a href="https://github.com/taxduo4ever">vegas</a>
- <a href="https://github.com/cupiidshot">Zaph</a> <a href="https://github.com/putmetorestimnotyourstosave">Jay</a> <a href="https://github.com/dr-vanta">Vanta</a> <a href="https://github.com/star-employee">Zixuan</a> 
+ <a href="https://github.com/married-inred">Zaph</a> <a href="https://github.com/putmetorestimnotyourstosave">Jay</a> <a href="https://github.com/dr-vanta">Vanta</a> <a href="https://github.com/star-employee">Zixuan</a> 
  
  <br> <a href="https://github.com/weavenest">other </a> <a href="https://github.com/cogheart"> accounts </a> 
 </details>   
