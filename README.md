@@ -35,10 +35,16 @@ ${\textsf{\color{#816E73}I I like hollowknight/ss, phighting!, }}$ <br>${\textsf
 <img width="100" height=“100” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_3283.gif"> 
 <img width="100" height=“100” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_3282.gif"> 
 
+<b> <I> [新book](https://pure-vessel.atabook.org/?page=1) [strawpage](https://cogheart.straw.page/) </I> </b> 
+
+
+<b> <I>  [my tree](https://colormytree.me/2026/01KBC8YSKA8SVJSCZRSE6F18WG) </I> </b>  
+
 
 
 <img height=“300” src="https://file.garden/aZrZgVKh3wfTGmod/IMG_3285.png"> 
   
+
 
 
 
